@@ -64,7 +64,7 @@ export const App = () => {
           {isGameOver ? (
             <div>
               <a
-                href='https://pawan244701.onrender.com/games'
+                href='https://pawan244701.vercel.app/games'
               >
                 Go Back
               </a>
