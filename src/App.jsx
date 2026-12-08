@@ -53,7 +53,7 @@ export const App = () => {
           <h1>Guess The Num</h1>
           <p>You'll get only 5 attempts to Guess</p>
           <div>
-            <a href='https://pawan244701.onrender.com/games'>Go Back</a>
+            <a href='https://pawan244701.vercel.app/games'>Go Back</a>
             <button onClick={handlePlay}>Play</button>
 
           </div>
